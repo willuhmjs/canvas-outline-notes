@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 
 # Install supercronic (Docker scheduling) and ca-certificates (for custom CA injection)
-ARG SUPERCRONIC_VERSION=0.2.33
+ARG SUPERCRONIC_VERSION=0.2.52
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates wget && \
     wget -qO /usr/local/bin/supercronic \
       "https://github.com/aptible/supercronic/releases/download/v${SUPERCRONIC_VERSION}/supercronic-linux-amd64" && \
